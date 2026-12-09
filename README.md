@@ -4,8 +4,8 @@
 
 <img alt="AI Engineer · Forward Deployed Engineer" src="assets/typing.svg" />
 
-I build ontology engines and GraphRAG search, and agent harnesses that own judging, retries and memory.<br/>
-Then I ship them into banking, capital and retail customers' On-premise environments and measure them there.
+I design ontology engines, GraphRAG retrieval and the runtimes that carry AI agents.<br/>
+I deliver them into the On-premise environments of bank, capital and retail customers, and verify them under the conditions they actually run in.
 
 <p>
   <img alt="Agentic AI" src="assets/badges/kw-agentic-ai.svg" />
@@ -32,14 +32,14 @@ Then I ship them into banking, capital and retail customers' On-premise environm
 
 ## What I do
 
-- **Ontology engine & search systems**: LLM-free ontology builds from documents, tables and databases, a PostgreSQL-native graph store, and one-shot GraphRAG retrieval with provenance.
-- **Agent harness research & development**: a state-machine runtime that owns judging, retries, termination, memory and tool search, compiled into PyPI · npm · MCP packages.
-- **XGEN maintenance & enterprise delivery**: porting the platform into air-gapped and On-premise customer environments, fixing what breaks there, and re-measuring under the same conditions.
+- **Ontology engine & search systems**: Building ontologies from documents, tables and databases without an LLM in the loop, keeping the graph natively in PostgreSQL, and answering in a single pass with the sources attached.
+- **Agent harness research & development**: Designing the runtime around the model, deciding when it judges, retries and stops, what it remembers and which tools it sees, and packaging the result for PyPI, npm and MCP.
+- **XGEN maintenance & enterprise delivery**: Bringing the platform into air-gapped and On-premise customer networks, resolving what surfaces there, and measuring again under the same conditions.
 
 ## Capabilities
 
 **Ontology & Retrieval** · [notes](https://blog.js-96.com/series/ontology-engineering/)<br/>
-Turning documents, CSV files and relational databases into an ontology, and answering from it with the evidence attached.<br/>
+Building ontologies from documents, CSV files and relational databases, and answering from them with the evidence attached.<br/>
 <code>Ontology&nbsp;modeling</code> <code>Build&nbsp;pipelines</code> <code>Incremental&nbsp;sync</code> <code>PostgreSQL&nbsp;graph&nbsp;store</code> <code>GraphRAG&nbsp;fusion</code> <code>BM25F&nbsp;·&nbsp;PPR&nbsp;·&nbsp;MMR&nbsp;ranking</code> <code>Citation&nbsp;tracking</code>
 
 **Agent Engineering** · [notes](https://blog.js-96.com/series/agent-harness/)<br/>
@@ -55,36 +55,53 @@ Building, deploying and maintaining XGEN inside customer networks, including res
 <code>Air-gapped&nbsp;k3s&nbsp;·&nbsp;Helm</code> <code>PII&nbsp;masking</code> <code>Guardrails</code> <code>Audit&nbsp;trails</code> <code>Vulnerability&nbsp;assessment&nbsp;response</code> <code>vLLM&nbsp;serving</code> <code>Dependency&nbsp;·&nbsp;SBOM&nbsp;review</code> <code>Next.js&nbsp;·&nbsp;FastAPI</code>
 
 **Data Science**<br/>
-Statistics, machine learning and deep learning research from my M.S. work, mainly forecasting and prediction.<br/>
+Statistical, machine learning and deep learning research from my M.S. studies, centered on forecasting and prediction.<br/>
 <code>Time-series&nbsp;forecasting</code> <code>DLinear&nbsp;·&nbsp;TimeMixer&nbsp;ensembles</code> <code>ML&nbsp;prediction</code> <code>Feature&nbsp;importance</code> <code>Clustering</code> <code>Text&nbsp;mining</code>
 
 ## Featured Projects
 
 - **[xgen-omnifuse](https://github.com/jinsoo96/js-omnifuse)** &nbsp;[![PyPI](assets/badges/pypi.svg)](https://pypi.org/project/xgen-omnifuse/)<br/>
-  Backend-agnostic one-shot **GraphRAG** search that fuses vector, graph and HippoRAG expansion into a single synthesis.<br/>
-  Result: on a public financial-regulation benchmark, multi-hop strict answers went from **19 to 103 of 120** with no LLM in retrieval.
+  Backend-agnostic one-shot **GraphRAG** retrieval that fuses vector search, graph traversal and HippoRAG expansion into a single synthesis.<br/>
+  Result: on a public financial-regulation benchmark, strict multi-hop answers rose from **19 to 103 of 120**, with no LLM in the retrieval path.
 
 - **[xgen-ontology-build](https://github.com/jinsoo96/js-ontology-build)** &nbsp;[![PyPI](assets/badges/pypi.svg)](https://pypi.org/project/xgen-ontology-build/)<br/>
-  Documents, tables and DB rows into a provenance-tracked **ontology**, LLM-free by default.<br/>
+  Turns documents, tables and database rows into an **ontology** that keeps the source of every fact, without an LLM by default.<br/>
   Result: output diff **0** against the product pipeline on a **14,924-chunk** real corpus.
 
 - **[xgen-harness](https://github.com/jinsoo96/xgen-harness-executor)** &nbsp;[![PyPI](assets/badges/pypi.svg)](https://pypi.org/project/xgen-harness/)<br/>
-  10-stage state-machine **agent execution engine** that compiles canvas agents into PyPI · npm · MCP packages.<br/>
-  Result: under the same strict-citation judge, scores that split between 0 and full marks settled to **0.70 – 0.98**.
+  A 10-stage state-machine **agent execution engine** that compiles canvas agents into PyPI, npm and MCP packages.<br/>
+  Result: under the same strict-citation judge, scores that had split between zero and full marks settled within **0.70 to 0.98**.
 
 - **[Jermes](https://github.com/jinsoo96/jermes)** &nbsp;![Python](assets/badges/python-flat.svg)<br/>
-  Self-improving agent that promotes a procedure to a skill only when its gain reproduces on held-out runs.<br/>
+  A self-improving agent that promotes a procedure to a skill only when its gain reproduces on held-out runs.<br/>
   Result: cumulative accuracy **44.2% → 88.9%** over 190 user questions.
 
 - **[XGEN MAKER](https://github.com/jinsoo96/xgen-maker)** &nbsp;![Python](assets/badges/python-flat.svg)<br/>
-  Development-automation harness that lands natural-language requests on exact files and lines through a code ontology of 23 repos.<br/>
+  A development-automation harness that maps natural-language requests to the exact files and lines, through a code ontology spanning 23 repositories.<br/>
   Result: **R@10 0.837** on 2,827 human-merged MRs.
 
 - **[Agethos](https://github.com/jinsoo96/agethos)** &nbsp;[![PyPI](assets/badges/pypi.svg)](https://pypi.org/project/agethos/)<br/>
-  Personality, memory and emotion for LLM agents, with a draft · judge · repair persona compiler.<br/>
+  Personality, memory and emotion for LLM agents, shaped by a persona compiler that drafts, judges and repairs.<br/>
   Result: persona compile fidelity **0.930**.
 
-Also building: [missile-studio](https://github.com/jinsoo96/missile-studio) · [js-image-studio](https://github.com/jinsoo96/js-image-studio) · [ALTERLENS](https://github.com/jinsoo96/alterlens) · [comfy-workflow-mcp](https://github.com/PlateerLab/comfy-workflow-mcp) · [xgen-mcp-harness](https://github.com/PlateerLab/xgen-mcp-harness). The full list with release and commit history is on the [blog](https://blog.js-96.com/projects/).
+## Recently Updated
+
+<!-- recent-repos:start -->
+- **[XGEN Aegis](https://github.com/jinsoo96/js-Aegis)** &nbsp;<sub>TypeScript · updated 2026.12.08</sub><br/>
+  AI governance, management and control kept in one ontology and operated through chat.
+- **[missile-studio](https://github.com/jinsoo96/missile-studio)** &nbsp;<sub>Python · updated 2026.11.27</sub><br/>
+  A personal LLM studio that brings model providers, local MCP servers and remote agent servers into one place.
+- **[OmniFuse](https://github.com/jinsoo96/js-omnifuse)** &nbsp;<sub>Python · updated 2026.11.06</sub><br/>
+  Backend-agnostic one-shot GraphRAG that fuses vector and graph seeds into a single synthesis.
+- **[xgen-ontology-build](https://github.com/jinsoo96/js-ontology-build)** &nbsp;<sub>Python · updated 2026.11.06</sub><br/>
+  Builds a clean knowledge graph from documents and tables on any graph store, and searches it in one pass.
+- **[js-image-studio](https://github.com/jinsoo96/js-image-studio)** &nbsp;<sub>Python · updated 2026.10.27</sub><br/>
+  Prompt-driven image generation, LoRA training and harness-based review on a self-hosted GPU server through MCP.
+- **[ALTERLENS](https://github.com/jinsoo96/alterlens)** &nbsp;<sub>TypeScript · updated 2026.10.12</sub><br/>
+  A mobile web app that redraws the street and the people in the camera frame into another world in real time.
+<!-- recent-repos:end -->
+
+The full list, with releases and commit history, is on the [blog](https://blog.js-96.com/projects/).
 
 ## Tech Stack
 
@@ -161,12 +178,6 @@ Also building: [missile-studio](https://github.com/jinsoo96/missile-studio) · [
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jinsoo96/jinsoo96/stats/langs-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jinsoo96/jinsoo96/stats/langs-light.svg" />
   <img width="330" alt="Most used languages" src="https://raw.githubusercontent.com/jinsoo96/jinsoo96/stats/langs-dark.svg" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jinsoo96/jinsoo96/snake/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jinsoo96/jinsoo96/snake/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/jinsoo96/jinsoo96/snake/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 </div>
