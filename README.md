@@ -87,7 +87,7 @@ Statistical, machine learning and deep learning research from my M.S. studies, c
 ## Recently Updated
 
 <!-- recent-repos:start -->
-- **[XGEN Aegis](https://github.com/jinsoo96/js-Aegis)** &nbsp;<sub>TypeScript · updated 2026.12.08</sub><br/>
+- **[XGEN Aegis](https://github.com/jinsoo96/js-Aegis)** &nbsp;<sub>TypeScript · updated 2026.12.10</sub><br/>
   AI governance, management and control kept in one ontology and operated through chat.
 - **[missile-studio](https://github.com/jinsoo96/missile-studio)** &nbsp;<sub>Python · updated 2026.11.27</sub><br/>
   A personal LLM studio that brings model providers, local MCP servers and remote agent servers into one place.
