@@ -87,12 +87,12 @@ Statistical, machine learning and deep learning research from my M.S. studies, c
 ## Recently Updated
 
 <!-- recent-repos:start -->
+- **[OmniFuse](https://github.com/jinsoo96/js-omnifuse)** &nbsp;<sub>Python · updated 2026.12.16</sub><br/>
+  Backend-agnostic one-shot GraphRAG that fuses vector and graph seeds into a single synthesis.
 - **[XGEN Aegis](https://github.com/jinsoo96/js-Aegis)** &nbsp;<sub>TypeScript · updated 2026.12.16</sub><br/>
   AI governance, management and control kept in one ontology and operated through chat.
 - **[missile-studio](https://github.com/jinsoo96/missile-studio)** &nbsp;<sub>Python · updated 2026.11.27</sub><br/>
   A personal LLM studio that brings model providers, local MCP servers and remote agent servers into one place.
-- **[OmniFuse](https://github.com/jinsoo96/js-omnifuse)** &nbsp;<sub>Python · updated 2026.11.06</sub><br/>
-  Backend-agnostic one-shot GraphRAG that fuses vector and graph seeds into a single synthesis.
 - **[xgen-ontology-build](https://github.com/jinsoo96/js-ontology-build)** &nbsp;<sub>Python · updated 2026.11.06</sub><br/>
   Builds a clean knowledge graph from documents and tables on any graph store, and searches it in one pass.
 - **[js-image-studio](https://github.com/jinsoo96/js-image-studio)** &nbsp;<sub>Python · updated 2026.10.27</sub><br/>
